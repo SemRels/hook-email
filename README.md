@@ -17,6 +17,14 @@ Install the binary in `~/.semrel/plugins/` or anywhere on your `$PATH`.
 
 ## Installation
 
+```sh
+semrel plugin install @semrel/hook-email
+```
+
+This installs the binary from the registry and records its checksums in
+`.semrel.lock`. See the [plugin documentation] for configuration, prerequisites,
+and dry-run behavior.
+
 ### Binary
 
 ```bash
@@ -96,3 +104,5 @@ sending the message.
 ## License
 
 Apache-2.0
+
+[plugin documentation]: https://www.semrel.io/plugins/hooks/hook-email/
